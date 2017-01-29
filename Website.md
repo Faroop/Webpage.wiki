@@ -1,0 +1,5 @@
+Welcome to the Web page wiki!
+
+This Page is a description of the website being hosted. This is a personal website held by a proprietary with web development and software engineering skills. These skills involve computer science and information technology to enhance business models and marketing strategies to meet consumer needs. We deal in high end web development, software development, data integration, and network security. The idea for the website came from a fellow developer Kyle CR Fahey (check his git hub). The initial process of development took place with accessing the back end of a website using online developer tools and was initiated onto a text editor (notepad in this case) with changes to the java script and certain tags highlighted in the website itself. Some of the meta data was also changed to meet the requirements of the website.
+
+The website features insight to feature such as web development and technology engineering, with hyperlinks to projects and open source software that was created through the users account. 
